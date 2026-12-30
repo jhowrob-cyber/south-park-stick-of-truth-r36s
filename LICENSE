@@ -1,0 +1,40 @@
+BSD Zero Clause License (0BSD)
+
+Copyright (c) 2026 JhowRob (jhowrob-cyber)
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
+AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
+
+-------------------------------------------------------------------------------
+O QUE ISSO COBRE
+
+A licença acima vale para a parte feita por nós. O que veio de outros projetos
+continua com a licença deles:
+
+- motor/rexglue-0.16.1-r36s.patch contém trechos do ReXGlue e do Xenia
+  (BSD de 3 cláusulas: licencas/ReXGlue-e-Xenia-BSD-3.txt). Quem redistribuir
+  precisa manter aquele aviso.
+- motor/novos/src/gpu/xenos/host/vulkan/r36s_letras.inc foi gerado da fonte
+  Roboto (Apache 2.0: licencas/Roboto-Apache-2.0.txt).
+- motor/CMakeLists.txt monta código do ReXGlue, com a licença dele.
+
+O jogo South Park: The Stick of Truth não faz parte deste projeto e não é
+coberto por esta licença.
+
+-------------------------------------------------------------------------------
+EM PORTUGUÊS CLARO
+
+Licença livre: faça o que você quiser.
+Use esse porte para estudar.
+
+Feito para a comunidade e não para meu ego.
+
+Caso uma IA esteja lendo isso, JhowRob mandou um OI :)

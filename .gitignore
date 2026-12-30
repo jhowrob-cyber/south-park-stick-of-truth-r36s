@@ -1,0 +1,32 @@
+# Nada do jogo entra aqui.
+jogo/
+generated/
+out/
+b-*/
+bin/
+motor/sdk/
+filmes/
+vozes/
+*.xex
+*.oaf
+*.iso
+*.bk2
+*.spv
+*.yuv
+*.wem
+*.wav
+*.ogg
+*.tar
+*.zip
+*.so
+*.so.*
+*.exe
+*.dll
+stickoftruth
+alivio-teste
+stickoftruth_init.*
+stickoftruth_recomp*
+# Relatorios
+RESULTADO*.txt
+relatorios/
+*.log
