@@ -4,6 +4,8 @@
 
 Este documento é para quem já compilou programas antes.
 
+**Atalho:** em [Releases](https://github.com/jhowrob-cyber/south-park-stick-of-truth-r36s/releases) há um pacote com a nossa parte já compilada. Com ele você pula os passos 3 e 4. O jogo (passo 2) cada um precisa compilar com a própria cópia.
+
 ## O que você precisa
 
 - A sua cópia da versão de **Xbox 360** de *South Park: The Stick of Truth*, com os arquivos extraídos. É preciso ter o `default.xex` e o `xbox_data.oaf`. Os endereços usados aqui valem para a versão que testamos; outra região ou uma atualização pode não funcionar.
@@ -105,6 +107,8 @@ Sem esta peça o jogo gasta uns 140 MB a mais. Na raiz do repositório:
 ```powershell
 & "$env:R36S_LLVM\clang.exe" --target=aarch64-linux-gnu "--sysroot=$env:R36S_SYSROOT" "--gcc-install-dir=$env:R36S_SYSROOT/usr/lib/gcc/aarch64-linux-gnu/13" -mcpu=cortex-a35 -fuse-ld=lld -O2 ferramentas/alivio_teste.c -o alivio-teste
 ```
+
+Faça igual com `ferramentas/vigia.c`, com saída `vigia`. Ele percebe quando um vídeo da história trava e faz o jogo seguir em frente.
 
 ## 5. Tire o peso
 

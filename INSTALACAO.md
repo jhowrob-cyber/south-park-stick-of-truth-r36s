@@ -27,7 +27,7 @@ Não mude o nome `south-park-teste`: o iniciador procura por ele.
 ### O que vai em `bin/`
 
 - `stickoftruth` e `librexgpu-xenos-r36srd.so`, que você compilou.
-- `alivio.so` e `alivio-teste`, se você fez o passo opcional.
+- `alivio.so`, `alivio-teste` e `vigia`, do pacote em [Releases](https://github.com/jhowrob-cyber/south-park-stick-of-truth-r36s/releases) ou compilados por você.
 - As bibliotecas do ReXGlue `linux-arm64` com final `rd`: todas as `librex...rd.so`, mais `libSDL3rd.so.0` e `libTracyClientrd.so`.
 - Do Ubuntu 24.04 arm64: `ld-linux-aarch64.so.1`, `libc.so.6`, `libm.so.6`, `libdl.so.2`, `libpthread.so.0`, `librt.so.1`, `libresolv.so.2`, `libutil.so.1`, `libstdc++.so.6`, `libgcc_s.so.1`, `libX11.so.6`, `libX11-xcb.so.1`, `libxcb.so.1`, `libXau.so.6`, `libXdmcp.so.6`, `libbsd.so.0`, `libmd.so.0`, `libffi.so.8` e `libwayland-client.so.0`.
 
