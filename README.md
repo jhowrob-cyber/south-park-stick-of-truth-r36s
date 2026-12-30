@@ -13,7 +13,7 @@ O código do jogo é traduzido no PC para o processador do aparelho (recompilaç
 
 - **O jogo não está aqui.** Nem os arquivos, nem o executável pronto. O executável é feito a partir do código do jogo, então cada pessoa precisa gerar o seu, com a própria cópia da versão de Xbox 360.
 - **É preciso um PC para montar.** Ainda não é "copiar e jogar". Veja [COMPILAR.md](COMPILAR.md).
-- **É uma versão beta.** Algumas cenas foram cortadas e há defeitos conhecidos, listados abaixo.
+- **É uma versão beta.** A maioria das cenas ficou de fora e há defeitos conhecidos, listados abaixo.
 
 ## Como está rodando
 
