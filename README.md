@@ -17,7 +17,9 @@ O código do jogo é traduzido no PC para o processador do aparelho (recompilaç
 
 ## Como está rodando
 
-Medido em um R36S, em uma sessão de 6 minutos sem fechar sozinho:
+![Gráfico do FPS em cada lugar, no teste 38 e na beta](imagens/fps.svg)
+
+A beta foi medida em um R36S, em uma sessão de 6 minutos sem fechar sozinho:
 
 | Lugar | Quadros por segundo |
 |---|---|
@@ -28,6 +30,12 @@ Medido em um R36S, em uma sessão de 6 minutos sem fechar sozinho:
 
 A cena do jogo é desenhada em 480x270 e ampliada para a tela.
 
+### De onde veio o ganho
+
+![Gráfico dos pedidos de desenho por imagem, antes e na beta](imagens/desenhos.svg)
+
+O jogo pinta a cena com centenas de formas pequenas, uma por uma. Nós juntamos as formas parecidas e mandamos tudo de uma vez.
+
 ## O que funciona
 
 - Som, músicas e falas.
@@ -36,6 +44,8 @@ A cena do jogo é desenhada em 480x270 e ampliada para a tela.
 - Menu próprio, com contador de FPS e créditos.
 
 ## O que falta
+
+![Gráfico das cenas: 7 no jogo, 5 trocadas por 1 segundo e 156 fora](imagens/cenas.svg)
 
 - **Cenas cortadas:** 156 dos 168 vídeos do jogo ficaram de fora. Veja [CENAS-CORTADAS.md](CENAS-CORTADAS.md).
 - **Tela preta só com o personagem?** É normal, não travou. Ali passaria uma cena que ainda não está nesta versão. Espere alguns segundos que o jogo continua sozinho.
